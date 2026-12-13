@@ -1,45 +1,45 @@
 {
  "today": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "segment": {
-   "n": 56,
-   "avg_importance": 39.2,
-   "pct_required": 14.3,
-   "avg_relevance": 36.6,
+   "n": 49,
+   "avg_importance": 16.3,
+   "pct_required": 12.2,
+   "avg_relevance": 15.5,
    "by_track": {
+    "其他": {
+     "n": 36,
+     "avg_importance": 2.1
+    },
     "工程/技術": {
-     "n": 28,
-     "avg_importance": 47.0
+     "n": 5,
+     "avg_importance": 61.0
     },
     "跨域-產品營運": {
-     "n": 9,
-     "avg_importance": 41.1
+     "n": 4,
+     "avg_importance": 50.0
     },
     "跨域-行銷內容": {
-     "n": 6,
-     "avg_importance": 49.2
-    },
-    "其他": {
-     "n": 10,
-     "avg_importance": 14.0
-    },
-    "跨域-資料分析": {
-     "n": 3,
-     "avg_importance": 25.0
+     "n": 4,
+     "avg_importance": 55.0
     }
    },
    "by_source": {
     "Yourator": {
-     "n": 27,
-     "avg_importance": 35.9
+     "n": 35,
+     "avg_importance": 2.0
+    },
+    "1111": {
+     "n": 2,
+     "avg_importance": 7.5
     },
     "indeed": {
-     "n": 15,
-     "avg_importance": 40.0
+     "n": 3,
+     "avg_importance": 56.7
     },
     "linkedin": {
-     "n": 14,
-     "avg_importance": 44.6
+     "n": 9,
+     "avg_importance": 60.6
     }
    }
   },
@@ -53,11 +53,11 @@
   }
  },
  "cumulative": {
-  "days": 151,
-  "total_segment_jobs": 14394,
+  "days": 152,
+  "total_segment_jobs": 14443,
   "total_baseline_jobs": 790,
-  "seg_avg_importance": 52.4,
-  "seg_pct_required": 32.6,
+  "seg_avg_importance": 52.3,
+  "seg_pct_required": 32.5,
   "base_avg_importance": 9.2,
   "base_pct_required": 0.4
  },
@@ -1568,6 +1568,16 @@
    "seg_avg_importance": 39.2,
    "seg_pct_required": 14.3,
    "seg_avg_relevance": 36.6,
+   "n_baseline": 0.0,
+   "base_avg_importance": 0.0,
+   "base_pct_required": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "n_segment": 49.0,
+   "seg_avg_importance": 16.3,
+   "seg_pct_required": 12.2,
+   "seg_avg_relevance": 15.5,
    "n_baseline": 0.0,
    "base_avg_importance": 0.0,
    "base_pct_required": 0.0
