@@ -1,49 +1,49 @@
 {
  "today": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "segment": {
-   "n": 49,
-   "avg_importance": 33.2,
-   "pct_required": 6.1,
-   "avg_relevance": 21.6,
+   "n": 64,
+   "avg_importance": 35.7,
+   "pct_required": 4.7,
+   "avg_relevance": 31.5,
    "by_track": {
-    "工程/技術": {
-     "n": 13,
-     "avg_importance": 40.4
+    "其他": {
+     "n": 25,
+     "avg_importance": 7.2
     },
     "跨域-產品營運": {
-     "n": 17,
-     "avg_importance": 41.8
+     "n": 12,
+     "avg_importance": 43.3
     },
     "跨域-行銷內容": {
-     "n": 4,
-     "avg_importance": 51.2
+     "n": 7,
+     "avg_importance": 48.6
     },
-    "其他": {
-     "n": 12,
-     "avg_importance": 1.2
+    "工程/技術": {
+     "n": 15,
+     "avg_importance": 62.3
     },
     "跨域-資料分析": {
-     "n": 3,
-     "avg_importance": 56.7
+     "n": 5,
+     "avg_importance": 62.0
     }
    },
    "by_source": {
     "Yourator": {
-     "n": 18,
-     "avg_importance": 20.0
+     "n": 17,
+     "avg_importance": 33.8
     },
     "1111": {
-     "n": 2,
-     "avg_importance": 0.0
+     "n": 9,
+     "avg_importance": 6.1
     },
     "linkedin": {
-     "n": 23,
-     "avg_importance": 43.7
+     "n": 18,
+     "avg_importance": 54.7
     },
     "indeed": {
-     "n": 6,
-     "avg_importance": 43.3
+     "n": 20,
+     "avg_importance": 33.5
     }
    }
   },
@@ -57,11 +57,11 @@
   }
  },
  "cumulative": {
-  "days": 161,
-  "total_segment_jobs": 14970,
+  "days": 162,
+  "total_segment_jobs": 15034,
   "total_baseline_jobs": 790,
-  "seg_avg_importance": 51.5,
-  "seg_pct_required": 31.5,
+  "seg_avg_importance": 51.4,
+  "seg_pct_required": 31.4,
   "base_avg_importance": 9.2,
   "base_pct_required": 0.4
  },
@@ -1672,6 +1672,16 @@
    "seg_avg_importance": 33.2,
    "seg_pct_required": 6.1,
    "seg_avg_relevance": 21.6,
+   "n_baseline": 0.0,
+   "base_avg_importance": 0.0,
+   "base_pct_required": 0.0
+  },
+  {
+   "date": "2026-12-22",
+   "n_segment": 64.0,
+   "seg_avg_importance": 35.7,
+   "seg_pct_required": 4.7,
+   "seg_avg_relevance": 31.5,
    "n_baseline": 0.0,
    "base_avg_importance": 0.0,
    "base_pct_required": 0.0
