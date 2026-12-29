@@ -1,60 +1,78 @@
 {
  "today": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "segment": {
-   "n": 23,
-   "avg_importance": 31.7,
-   "pct_required": 4.3,
-   "avg_relevance": 26.2,
+   "n": 58,
+   "avg_importance": 21.7,
+   "pct_required": 6.9,
+   "avg_relevance": 18.1,
    "by_track": {
-    "工程/技術": {
-     "n": 7,
-     "avg_importance": 40.7
-    },
     "跨域-產品營運": {
-     "n": 2,
-     "avg_importance": 35.0
-    },
-    "其他": {
-     "n": 6,
-     "avg_importance": 13.3
+     "n": 13,
+     "avg_importance": 45.4
     },
     "跨域-行銷內容": {
-     "n": 1,
-     "avg_importance": 40.0
+     "n": 5,
+     "avg_importance": 53.0
+    },
+    "工程/技術": {
+     "n": 3,
+     "avg_importance": 46.7
+    },
+    "其他": {
+     "n": 36,
+     "avg_importance": 6.0
     },
     "跨域-資料分析": {
-     "n": 7,
-     "avg_importance": 36.4
+     "n": 1,
+     "avg_importance": 45.0
     }
    },
    "by_source": {
     "Yourator": {
-     "n": 2,
-     "avg_importance": 32.5
+     "n": 6,
+     "avg_importance": 39.2
+    },
+    "1111": {
+     "n": 37,
+     "avg_importance": 8.7
     },
     "linkedin": {
-     "n": 21,
-     "avg_importance": 31.7
+     "n": 13,
+     "avg_importance": 50.0
+    },
+    "indeed": {
+     "n": 2,
+     "avg_importance": 25.0
     }
    }
   },
   "baseline": {
-   "n": 0,
-   "avg_importance": 0.0,
+   "n": 49,
+   "avg_importance": 3.0,
    "pct_required": 0.0,
-   "avg_relevance": 0.0,
-   "by_track": {},
-   "by_source": {}
+   "avg_relevance": 2.0,
+   "by_track": {
+    "其他": {
+     "n": 49,
+     "avg_importance": 3.0
+    }
+   },
+   "by_source": {
+    "1111": {
+     "n": 49,
+     "avg_importance": 3.0
+    }
+   }
   }
  },
  "cumulative": {
-  "days": 167,
-  "total_segment_jobs": 15263,
-  "total_baseline_jobs": 790,
-  "seg_avg_importance": 51.1,
-  "seg_pct_required": 31.1,
-  "base_avg_importance": 9.2,
+  "days": 168,
+  "total_segment_jobs": 15321,
+  "total_baseline_jobs": 839,
+  "seg_avg_importance": 51.0,
+  "seg_pct_required": 31.0,
+  "base_avg_importance": 8.8,
   "base_pct_required": 0.4
  },
  "trend": [
@@ -1726,6 +1744,16 @@
    "seg_avg_relevance": 26.2,
    "n_baseline": 0.0,
    "base_avg_importance": 0.0,
+   "base_pct_required": 0.0
+  },
+  {
+   "date": "2026-12-28",
+   "n_segment": 58.0,
+   "seg_avg_importance": 21.7,
+   "seg_pct_required": 6.9,
+   "seg_avg_relevance": 18.1,
+   "n_baseline": 49.0,
+   "base_avg_importance": 3.0,
    "base_pct_required": 0.0
   }
  ]
